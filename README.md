@@ -2,6 +2,12 @@
 
 Terraform module to create the Drata Autopilot Role in AWS
 
+## Root Account Deployment Script
+
+This repository includes `./deploy-root-account.sh` to run `terraform init` (S3 backend), `validate`, and `plan`/`apply` against your root account.
+
+
+
 ## Usage
 
 **Note** the example below uses `ref=main`. It is recommended to pin this module to a specific tag version (i.e. `ref=1.0.0`) to avoid breaking changes. See the [releases page](https://github.com/drata/terraform-aws-drata-autopilot-role/releases) for a list of published versions.
